@@ -36,43 +36,43 @@ This lab demonstrates the use of Splunk SPL (search processing language) to mine
 
 <img width="2551" height="1265" alt="image" src="https://github.com/user-attachments/assets/b88cae46-982e-4a93-b54e-0ed5863b30f4" />
 
-**Screenshot-6:**
+**Screenshot-6:** Utilising the | top command to identify the primaryu host IP addresses responsible for the 404 file not found errors indicating a reconnaissance sweep.
 
 <img width="2558" height="1282" alt="image" src="https://github.com/user-attachments/assets/6b06cec8-7816-46c7-b0bd-8399ca340166" />
 
-**Screenshot-7:**
+**Screenshot-7:** Filtering raw logs for a specific IP address (87.194.216.51) alongside the 404 status code to analyse the exact URLs and directories being probed.
 
 <img width="2558" height="1263" alt="image" src="https://github.com/user-attachments/assets/c512cce8-4fe8-4d14-982c-51384fcfd714" />
 
-**Screenshot-8:**
+**Screenshot-8:** Conducting a global search for attempts to access a highly sensitive files (passwords.pdf) and aggregating the top client IP addresses engaged in this suspicious activity.
 
 <img width="2544" height="1018" alt="image" src="https://github.com/user-attachments/assets/db943c5b-ee9d-4c1b-93fb-f6536b169102" />
 
-**Screenshot-9:**
+**Screenshot-9:** Changing to business intelligence by filtering for successful purchases (status=200 action=purchase) and mapping the volume of sales across product categories.
 
 <img width="2558" height="1065" alt="image" src="https://github.com/user-attachments/assets/2b532201-eff5-4504-8823-9a3810e0f3e6" />
 
-**Screenshot-10:**
+**Screenshot-10:** Identifying lost revenue and broken links by filtering for unsuccessful purchase attempts (status!=200) and aggregating the errors by game category.
 
 <img width="2558" height="1251" alt="image" src="https://github.com/user-attachments/assets/aa3ce5de-a460-47bc-9fa1-ab4dc7fd8cc1" />
 
-**Screenshot-11:**
+**Screenshot-11:** Converting the statistical data of unsuccessful purchases into a clear Trellis bar chart to easily identify which game categories are experiencing the highest failure rates.
 
 <img width="2558" height="1270" alt="image" src="https://github.com/user-attachments/assets/9e4cee2d-e6d4-4a24-8e00-c63b1635f79a" />
 
-**Screenshot-12:**
+**Screenshot-12:** Extracting User Agent data to identify the most popular web browsers accessing the site, providing actionable intelligence for the web development team.
 
 <img width="2558" height="1242" alt="image" src="https://github.com/user-attachments/assets/8a737dab-7e29-4c8e-b2ed-9c2177149844" />
 
-**Screenshot-13:**
+**Screenshot-13:** Using the eval and searchamatch functions to map raw user agents strings into three distinct browser categories (Safari, Chrome, Mozilla), visualised as a bar chart.
 
 <img width="2558" height="1319" alt="image" src="https://github.com/user-attachments/assets/e85b96a6-76ee-47fb-9961-549c07a667e6" />
 
-**Screenshot-14:**
+**Screenshot-14:** Filtering raw events by a specific client IP and POST method to clearly identify how shopping cart variables like (action=purchases and productId) are passed through the URI string.
 
 <img width="2558" height="1158" alt="image" src="https://github.com/user-attachments/assets/26f388ad-8176-4fdb-a21c-285e5d0f6f01" />
 
-**Screenshot-15:**
+**Screenshot-15:** Querying successful POST purchase actions and utilising the | top command to rank individual product IDs by totatl sales volume.
 
 <img width="2558" height="973" alt="image" src="https://github.com/user-attachments/assets/4b5df941-c5e3-48e1-b88e-66c36cff66ff" />
 
