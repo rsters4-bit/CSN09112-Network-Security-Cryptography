@@ -17,20 +17,68 @@ This lab demonstrates the use of Splunk SPL (search processing language) to mine
 <img width="2558" height="1302" alt="image" src="https://github.com/user-attachments/assets/a9fa1891-e99d-4a3d-96b4-dc9bb6093067" />
 
 **Screenshot-1:**
+
 <img width="2555" height="1328" alt="image" src="https://github.com/user-attachments/assets/d445da13-d0b7-4c4c-8eee-273fb355e126" />
+
+**Screenshot-2:**
+
 <img width="2518" height="1265" alt="image" src="https://github.com/user-attachments/assets/d53f9a8e-42a2-4323-8ee5-b022e493d312" />
+
+**Screenshot-3:**
+
 <img width="2558" height="1127" alt="image" src="https://github.com/user-attachments/assets/c9668d17-ce9c-4ad0-83ce-a0238ad1aebf" />
+
+**Screenshot-4:**
+
 <img width="2558" height="1293" alt="image" src="https://github.com/user-attachments/assets/40273b32-65e5-4017-8625-5d2b11f87316" />
+
+**Screenshot-5:**
+
 <img width="2551" height="1265" alt="image" src="https://github.com/user-attachments/assets/b88cae46-982e-4a93-b54e-0ed5863b30f4" />
+
+**Screenshot-6:**
+
 <img width="2558" height="1282" alt="image" src="https://github.com/user-attachments/assets/6b06cec8-7816-46c7-b0bd-8399ca340166" />
+
+**Screenshot-7:**
+
 <img width="2558" height="1263" alt="image" src="https://github.com/user-attachments/assets/c512cce8-4fe8-4d14-982c-51384fcfd714" />
+
+**Screenshot-8:**
+
 <img width="2544" height="1018" alt="image" src="https://github.com/user-attachments/assets/db943c5b-ee9d-4c1b-93fb-f6536b169102" />
+
+**Screenshot-9:**
+
 <img width="2558" height="1065" alt="image" src="https://github.com/user-attachments/assets/2b532201-eff5-4504-8823-9a3810e0f3e6" />
+
+**Screenshot-10:**
+
 <img width="2558" height="1251" alt="image" src="https://github.com/user-attachments/assets/aa3ce5de-a460-47bc-9fa1-ab4dc7fd8cc1" />
+
+**Screenshot-11:**
+
 <img width="2558" height="1270" alt="image" src="https://github.com/user-attachments/assets/9e4cee2d-e6d4-4a24-8e00-c63b1635f79a" />
+
+**Screenshot-12:**
+
 <img width="2558" height="1242" alt="image" src="https://github.com/user-attachments/assets/8a737dab-7e29-4c8e-b2ed-9c2177149844" />
+
+**Screenshot-13:**
+
 <img width="2558" height="1319" alt="image" src="https://github.com/user-attachments/assets/e85b96a6-76ee-47fb-9961-549c07a667e6" />
+
+**Screenshot-14:**
+
 <img width="2558" height="1158" alt="image" src="https://github.com/user-attachments/assets/26f388ad-8176-4fdb-a21c-285e5d0f6f01" />
+
+**Screenshot-15:**
+
 <img width="2558" height="973" alt="image" src="https://github.com/user-attachments/assets/4b5df941-c5e3-48e1-b88e-66c36cff66ff" />
+
+**Screenshot-16:**
+
 <img width="2558" height="1006" alt="image" src="https://github.com/user-attachments/assets/b1d82a1c-5994-47ba-af94-dd7206814654" />
+
+**Screenshot-17:**
 
