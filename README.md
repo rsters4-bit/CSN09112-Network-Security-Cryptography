@@ -18,8 +18,8 @@ This repository documents my coursework and lab progress for CSN09112 Network Se
 * [Lab 3: AWS Architecture](Lab_3_AWS_Architecture.md)
 * [Lab 4: Symmetric Key & Hashing](Lab_4_Symmetric_key_&_Hashing.md)
 * [Lab 5: Public key and Key exchange](Lab_5_Public_key_and_Key_exchange.md)
-* [Lab 6: Digital_Certificates] still in progress
-* [Lab 7: Network Forensics] still in progress
+* [Lab 6: Digital_Certificates](Lab_6_Digital_Certificates.md) still in progress
+* [Lab 7: Network Forensics](Lab_7_Network_Forensics.md) still in progress
 * [Lab 8: Splunk](Lab_8_Splunk.md)
 
 
