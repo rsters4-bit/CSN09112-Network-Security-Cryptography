@@ -76,9 +76,9 @@ This lab demonstrates the use of Splunk SPL (search processing language) to mine
 
 <img width="2558" height="973" alt="image" src="https://github.com/user-attachments/assets/4b5df941-c5e3-48e1-b88e-66c36cff66ff" />
 
-**Screenshot-16:**
+**Screenshot-16:** Using the cart.do logs to trace the top selling product ID (wc-sh-g04) back to its parent category, confirming it belongs to the SHOOTER genre.
 
 <img width="2558" height="1006" alt="image" src="https://github.com/user-attachments/assets/b1d82a1c-5994-47ba-af94-dd7206814654" />
 
-**Screenshot-17:**
+**Screenshot-17:** Performing a reverse lookup on the STRATEGY category to extract and rank all specific product IDs associated with strategy genre.
 
