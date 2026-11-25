@@ -6,3 +6,4 @@ This lab demonstrates the use of Splunk SPL (search processing language) to mine
 ## Key difficulties
 ## Supporting screenshots
 <img width="2558" height="1302" alt="image" src="https://github.com/user-attachments/assets/a9fa1891-e99d-4a3d-96b4-dc9bb6093067" />
+<img width="2555" height="1328" alt="image" src="https://github.com/user-attachments/assets/d445da13-d0b7-4c4c-8eee-273fb355e126" />
