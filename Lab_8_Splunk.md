@@ -12,4 +12,5 @@ This lab demonstrates the use of Splunk SPL (search processing language) to mine
 <img width="2558" height="1293" alt="image" src="https://github.com/user-attachments/assets/40273b32-65e5-4017-8625-5d2b11f87316" />
 <img width="2551" height="1265" alt="image" src="https://github.com/user-attachments/assets/b88cae46-982e-4a93-b54e-0ed5863b30f4" />
 <img width="2558" height="1282" alt="image" src="https://github.com/user-attachments/assets/6b06cec8-7816-46c7-b0bd-8399ca340166" />
+<img width="2544" height="1018" alt="image" src="https://github.com/user-attachments/assets/db943c5b-ee9d-4c1b-93fb-f6536b169102" />
 ![Uploading image.png…]()
