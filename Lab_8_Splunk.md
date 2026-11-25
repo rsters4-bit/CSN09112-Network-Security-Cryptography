@@ -1,5 +1,7 @@
 ## Lab 8 **Splunk**
+
 ## Overview
+This lab demonstrates the use of Splunk SPL (search processing language) to mine Apache web server logs for the Buttercup games dataset. The analysis is split into two main phases, first of identifying potential security anomalies such as reconnaissance and file enumeration and second extracting business intelligence such as sales metrics and user environment.
 ## Key elements of learning
 ## Key difficulties
 ## Supporting screenshots
