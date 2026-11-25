@@ -2,7 +2,12 @@
 
 ## Overview
 This lab demonstrates the use of Splunk SPL (search processing language) to mine Apache web server logs for the Buttercup games dataset. The analysis is split into two main phases, first of identifying potential security anomalies such as reconnaissance and file enumeration and second extracting business intelligence such as sales metrics and user environment.
+
 ## Key elements of learning
+* SPL Fundamentals: Learned how to write search processing language queries to filter and extract data from large Apache web server logs.
+* Data formatting and visualisation: Gained hands on experience using pipe commands such as | top, | stats, and | chart. to transform raw log events into clean statistical tables and visual graphs.
+* Dual purpose log analysis: Realising that the exact same dataset can be mined for two completely different purpose such as threat hunting (identifying reconnaissance IP addresses sweeping for passwords.pdf) and business analytics (mapping productId's to successful checkout events).
+* Field Extraction: Learned how to use specific log fields such as clientip, status, and categoryId to track both attacker behavior and customer trends.
 ## Key difficulties
 ## Supporting screenshots
 <img width="2558" height="1302" alt="image" src="https://github.com/user-attachments/assets/a9fa1891-e99d-4a3d-96b4-dc9bb6093067" />
