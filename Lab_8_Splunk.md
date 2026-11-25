@@ -8,7 +8,11 @@ This lab demonstrates the use of Splunk SPL (search processing language) to mine
 * **Data formatting and visualisation**: Gained hands on experience using pipe commands such as | top, | stats, and | chart. to transform raw log events into clean statistical tables and visual graphs.
 * **Dual purpose log analysis**: Realising that the exact same dataset can be mined for two completely different purpose such as threat hunting (identifying reconnaissance IP addresses sweeping for passwords.pdf) and business analytics (mapping productId's to successful checkout events).
 * **Field Extraction**: Learned how to use specific log fields such as clientip, status, and categoryId to track both attacker behavior and customer trends.
+  
 ## Key difficulties
+* **Raw searches & Piped Commands**: It was a little tricky to understand the difference between running a basic keyword search which highlights text in the raw event logs and using a piped command to actually parse that data into a statistical table.
+* **Reading raw log syntax**: Parsing the raw Apache log strings took some getting used to specifically learning how to visually separate the URL/URI parameters from the long browser user agent strings bundled in the same event.
+* **Navigating the Splunk GUI**: It took a bit of trial and error to get use to the Splunk interface, specifically remembering when to switch between the Events, Statistics, and Visualisation tabs depending on whether i was viewing raw logs or aggregated chart date.
 ## Supporting screenshots
 <img width="2558" height="1302" alt="image" src="https://github.com/user-attachments/assets/a9fa1891-e99d-4a3d-96b4-dc9bb6093067" />
 <img width="2555" height="1328" alt="image" src="https://github.com/user-attachments/assets/d445da13-d0b7-4c4c-8eee-273fb355e126" />
