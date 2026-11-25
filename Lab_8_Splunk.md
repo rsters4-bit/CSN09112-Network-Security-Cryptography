@@ -16,23 +16,23 @@ This lab demonstrates the use of Splunk SPL (search processing language) to mine
 ## Supporting screenshots
 <img width="2558" height="1302" alt="image" src="https://github.com/user-attachments/assets/a9fa1891-e99d-4a3d-96b4-dc9bb6093067" />
 
-**Screenshot-1:**
+**Screenshot-1:** Raw search filtering for all HTTP Get requests to establish traffic, returning 24,866 total events across the web server logs.
 
 <img width="2555" height="1328" alt="image" src="https://github.com/user-attachments/assets/d445da13-d0b7-4c4c-8eee-273fb355e126" />
 
-**Screenshot-2:**
+**Screenshot-2:** Expanding a single raw log event to demonstrate how Splunk automatically parses the data into structured fields such as clientip, status, and url.
 
 <img width="2518" height="1265" alt="image" src="https://github.com/user-attachments/assets/d53f9a8e-42a2-4323-8ee5-b022e493d312" />
 
-**Screenshot-3:**
+**Screenshot-3:** Utilising the | top command to aggregate data and identify the most active client IP addresses accessing the site.
 
 <img width="2558" height="1127" alt="image" src="https://github.com/user-attachments/assets/c9668d17-ce9c-4ad0-83ce-a0238ad1aebf" />
 
-**Screenshot-4:**
+**Screenshot-4:** Generating a statistical table of the top HTTP status codes to evaluate site health and highlight the frequency of server errors and missing pages.
 
 <img width="2558" height="1293" alt="image" src="https://github.com/user-attachments/assets/40273b32-65e5-4017-8625-5d2b11f87316" />
 
-**Screenshot-5:**
+**Screenshot-5:** Narrowing the search parameters to isolate failed requests (status=404) to begin investigating potential malicious reconnaissance or broken links
 
 <img width="2551" height="1265" alt="image" src="https://github.com/user-attachments/assets/b88cae46-982e-4a93-b54e-0ed5863b30f4" />
 
