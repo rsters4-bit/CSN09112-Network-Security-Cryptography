@@ -51,5 +51,6 @@ This repository documents my coursework and lab progress for CSN09112 Network Se
 <img width="2558" height="1415" alt="image" src="https://github.com/user-attachments/assets/22be5a72-aa34-48a7-a17b-d391b5c9469f" />
 
 * **Kali Linux — Mono, Snort & Unzip Dependencies Installed:**
-<img width="2558" height="1415" alt="image" src="https://github.com/user-attachments/assets/22be5a72-aa34-48a7-a17b-d391b5c9469f" />
+<img width="2556" height="1368" alt="image" src="https://github.com/user-attachments/assets/4acd9dfc-4837-44c9-9e95-c45192ca8b0b" />
+
 
