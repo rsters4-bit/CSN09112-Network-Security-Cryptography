@@ -37,3 +37,19 @@ This repository documents my coursework and lab progress for CSN09112 Network Se
 * **Windows 10 (Target / IDS):** `192.168.50.10` — Snort 2.9.20, Wireshark, `b.exe`
 * **Kali Linux (C2 Controller):** `192.168.50.20` — Mono (`c.exe`), Snort, Wireshark, Python 3, `nc`
 
+### Section 3: Testbed Setup Evidence
+* **Windows 10 — Wireshark 5.0.0 Installation:**
+  <img width="2201" height="1375" alt="image" src="https://github.com/user-attachments/assets/fe0b15c1-3f48-4aff-9053-a72f6d6605e2" />
+
+* **Windows 10 — Snort 2.9.20 Installation:**
+<img width="1993" height="1237" alt="image" src="https://github.com/user-attachments/assets/0ebb52fb-da9b-46a7-acf9-19c9da348c6b" />
+
+* **Windows 10 — Snort Version (`-V`) & Interface Index (`-W`) Check:**
+ <img width="2091" height="878" alt="image" src="https://github.com/user-attachments/assets/eb6eef11-2a79-4a96-935f-150a48fdb057" />
+
+* **Windows 10 — ILSpy 11.3 Installation:**
+<img width="2558" height="1415" alt="image" src="https://github.com/user-attachments/assets/22be5a72-aa34-48a7-a17b-d391b5c9469f" />
+
+* **Kali Linux — Mono, Snort & Unzip Dependencies Installed:**
+<img width="2558" height="1415" alt="image" src="https://github.com/user-attachments/assets/22be5a72-aa34-48a7-a17b-d391b5c9469f" />
+
