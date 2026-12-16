@@ -53,4 +53,10 @@ This repository documents my coursework and lab progress for CSN09112 Network Se
 * **Kali Linux — Mono, Snort & Unzip Dependencies Installed:**
 <img width="2556" height="1368" alt="image" src="https://github.com/user-attachments/assets/4acd9dfc-4837-44c9-9e95-c45192ca8b0b" />
 
+### Section 4: Botnet Analysis and Incident Report Evidence
+
+<img width="2213" height="1317" alt="image" src="https://github.com/user-attachments/assets/908599d9-c594-4949-a2f4-55773b278ab0" />
+
+<img width="821" height="169" alt="image" src="https://github.com/user-attachments/assets/4007edff-ca30-445f-b971-1bf8dcec69fa" />
+<img width="644" height="181" alt="image" src="https://github.com/user-attachments/assets/d38a73cc-20a9-4449-ab41-0d9c0039b0f4" />
 
