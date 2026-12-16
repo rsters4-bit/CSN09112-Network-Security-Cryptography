@@ -1,0 +1,32 @@
+1`	1{g
+InterNetwork
+[*]Bot Cmd: 
+Sending 
+... Received 
+Receiver timeed out 
+H572uA9ebJKbbjjOPobKYw==
+Rh0xel3DKoqUVlNpV/8nmQ==
+xVPDRdUtzsjxlYaJQUOSYQ==
+Py5ava4swdZYgXiec9DvTQ==
+Jzy5lo03dYZUy7bdRuxOrQ==
+10.10.10.10
+10.1.1.200
+myfile.txt
+[*]sleep
+VS_VERSION_INFO
+VarFileInfo
+Translation
+StringFileInfo
+000004b0
+FileDescription
+FileVersion
+0.0.0.0
+InternalName
+bot.exe
+LegalCopyright
+OriginalFilename
+bot.exe
+ProductVersion
+0.0.0.0
+Assembly Version
+0.0.0.0

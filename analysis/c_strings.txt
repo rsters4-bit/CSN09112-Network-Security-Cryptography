@@ -1,0 +1,18 @@
+Bot Controller Version 9.0 -  - 2026/2027 (27 Oct 2026)
+VS_VERSION_INFO
+VarFileInfo
+Translation
+StringFileInfo
+000004b0
+FileDescription
+FileVersion
+0.0.0.0
+InternalName
+controller.exe
+LegalCopyright
+OriginalFilename
+controller.exe
+ProductVersion
+0.0.0.0
+Assembly Version
+0.0.0.0
