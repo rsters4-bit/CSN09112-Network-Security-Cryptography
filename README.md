@@ -66,3 +66,7 @@ This repository documents my coursework and lab progress for CSN09112 Network Se
 
 * **Static analysis of b.exe - using monodis identifying port 5000 and string masking.**
   <img width="710" height="882" alt="image" src="https://github.com/user-attachments/assets/af801356-2279-49c0-aeb0-0be5895c0359" />
+<img width="1485" height="283" alt="image" src="https://github.com/user-attachments/assets/30d3b1c1-5f3e-4fba-a7b7-bd39bd5382ab" />
+<img width="638" height="906" alt="image" src="https://github.com/user-attachments/assets/fd4e0960-b549-45dd-a442-875d3a4487e9" />
+
+
