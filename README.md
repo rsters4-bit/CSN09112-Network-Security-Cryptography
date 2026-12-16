@@ -63,3 +63,6 @@ This repository documents my coursework and lab progress for CSN09112 Network Se
 
 * **Reassembled application layer C2 request - response dialogue extracted from baseline_40772308.pcapng.**
   <img width="1949" height="1093" alt="image" src="https://github.com/user-attachments/assets/a344d5b3-9559-4fdc-846e-77405838265a" />
+
+* **Static analysis of b.exe - using monodis identifying port 5000 and string masking.**
+  <img width="710" height="882" alt="image" src="https://github.com/user-attachments/assets/af801356-2279-49c0-aeb0-0be5895c0359" />
