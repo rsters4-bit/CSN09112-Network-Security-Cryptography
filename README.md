@@ -61,5 +61,5 @@ This repository documents my coursework and lab progress for CSN09112 Network Se
 * **Baseline Wireshark trace - (baseline_40772308.pcpapng) capturing TCP port scanning across 5000-5010 and active C2 session setup on port 5001.**
 <img width="2213" height="1317" alt="image" src="https://github.com/user-attachments/assets/908599d9-c594-4949-a2f4-55773b278ab0" />
 
-* ** Reassembled application layer C2 request - response dialogue extracted from baseline_40772308.pcapng.**
+* **Reassembled application layer C2 request - response dialogue extracted from baseline_40772308.pcapng.**
   <img width="1949" height="1093" alt="image" src="https://github.com/user-attachments/assets/a344d5b3-9559-4fdc-846e-77405838265a" />
