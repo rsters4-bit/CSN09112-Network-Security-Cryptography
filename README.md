@@ -76,4 +76,5 @@ This repository documents my coursework and lab progress for CSN09112 Network Se
 
 <img width="840" height="130" alt="image" src="https://github.com/user-attachments/assets/b0cf86cb-fb99-48f2-8ce2-4477f0d94c6a" />
 
+<img width="1102" height="766" alt="image" src="https://github.com/user-attachments/assets/b869b403-0ece-42f2-bf0b-6ea149fb5720" />
 
