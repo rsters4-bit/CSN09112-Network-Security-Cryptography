@@ -1,7 +1,7 @@
 ## Coursework: Botnet Analysis with Intrusion Detection
 
 ### Progress Checklist
-- [x] **Section 3:** Isolated Host-Only testbed (`192.168.50.0/24`), Snort 2.9.20 validated, `c.exe` verified on Kali
+- [x] **Section 3:** Isolated Host-Only testbed (`192.168.50.0/24' and '192.168.60.0/24'), Ipv4 forwarding, Snort '2.9.20-WIN64' validated, `c.exe` verified on Kali
 - [x] **Section 4:** Baseline Wireshark capture (`pcaps/`), static analysis, and payload decoding (`analysis/`)
 - [x] **Section 5:** Custom Snort rules & alerts (`ids-snort/`), egress firewall blocking TCP 5000–5010 (`firewall/`)
 
