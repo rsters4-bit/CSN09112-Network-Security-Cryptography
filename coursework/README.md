@@ -52,7 +52,7 @@ For this coursework I analysed the provided botnet agent (**b.exe**) and control
 - On Snort, **mkdir C:\Snort\log** said the folder already existed, I ran with **-k none** on interface **4** to avoid checksum drops from virtual NIC offloading, and **-q** hid the summary stats on exit so **Ctrl + C** only printed "*** Caught Int-Signal". I checked the benign test visually side-by-side instead and confirmed nothing fired after **11:02:40.758266**.
 - My first **b.exe** run did not show **sid:1000002** or **sid:1000004** in the capture window, so I sent quick CRLF PowerShell tests on port **5001** to trigger all 6 rules live. Also, **sid:1000001** fired 4 times on closed-port **5000** retries and again on single replay port **57899** (inside the 10s **detection_filter** window), and Snort 2.9 printed **attempted-recon** as **Attempted Information Leak**. I noted both as limitations to tune later.
 - Because Snort only logs traffic, **b.exe** could still talk to Kali while alerts were firing. Adding **Block-Botnet-C2-5000-5010** in Windows Defender Firewall with dropped-connection logging confirmed **ping** worked while **b.exe** failed.
-- Coursework folders started out mixed in with my labs at the root, and my Notepad screenshot cut off the right side of **local.rules**. I moved everything coursework-related under **coursework/**, linked the subfolder markdown files here, and pasted the full rules as plain text in the report.
+
   
 ### Section 3 - Testbed Setup and Tooling
 
