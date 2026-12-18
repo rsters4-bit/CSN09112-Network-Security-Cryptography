@@ -92,9 +92,6 @@ Follow TCP Stream output for tcp.stream eq 6 in baseline_40772308.pcapng (223 by
 
 Static IL disassembly excerpt from b_disasm.il (monodis) showing hardcoded starting port 5000 (IL_0018), XOR derivation with 289624359 (IL_006e-IL_007a), and masked helper calls inside class '┌'.
 
-9. image_a704f5.png  (optional - or upload the .py file to analysis/ instead)
-Caption: Python script using Index of Coincidence and chi-squared scoring to estimate key length and decrypt the 168-character hinting payload.
-
 <img width="940" height="259" alt="image" src="https://github.com/user-attachments/assets/fadb3262-8366-4321-bc92-9a94c3d7dbb6" />
 
 Decryption output peaking at key length 8 (IoC 0.0762), recovering key TOULOUSE and the AES/Rijndael plaintext.
