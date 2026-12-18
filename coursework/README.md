@@ -18,15 +18,24 @@ This Coursework investigates a provided botnet agent (b.exe) and Command and Con
 | `cw.zip` (Original Archive) | 587,935 bytes | `6e6c56077cdc63cce814e802052f997cd4f1f4a3d2dee17f9c6c7b36d4d0725d` |
 
 ### Progress Checklist
-- [x] **Section 3:** Isolated Host-Only testbed (`192.168.50.0/24' and '192.168.60.0/24'), Ipv4 forwarding, Snort '2.9.20-WIN64' validated, `c.exe` verified on Kali
-- [x] **Section 4:** Baseline Wireshark capture (`pcaps/`), static analysis, and payload decoding (`analysis/`)
-- [x] **Section 5:** Custom Snort rules & alerts (`ids-snort/`), egress firewall blocking TCP 5000–5010 (`firewall/`)
+
+- [x] **Section 3 (Testbed):** Isolated two-subnet VMware testbed (`192.168.50.0/24` and `192.168.60.0/24`), IPv4 forwarding verified, Snort `2.9.20-WIN64` validated, `c.exe` verified on Kali
+- [x] **Section 4 (Analysis):** Baseline capture ([`pcaps/`](./pcaps/)), port `5000–5010` probing, static IL disassembly (`monodis`) & `System.IO` host checks, Vigenère decryption (`TOULOUSE`), and manual `nc` replay ([`analysis/`](./analysis/))
+- [x] **Section 5 (IDS & Containment):** Custom Snort rules (`sid:1000001`–`1000006`), live alert testing & benign check ([`ids-snort/`](./ids-snort/)), and outbound firewall containment with `pfirewall.log` drop evidence ([`firewall/`](./firewall/))
 
 ### Testbed Setup
-* **Network:** Two isolated VMware Workstation subnets - Internal Host-Only (`VMnet1`, `192.168.50.0/24`) and External C2 LAN segment ('192.168.60.0/24')
-* **Windows 10 (Target & Snort IDS):** 'Ethernet0' (`192.168.50.10/24`, gateway '192.168.50.20') - Snort '2.9.20-WIN64 GRE (Build 82)' (interface '4'), Wireshark, Windows Defender Firewall ('Block-Botnet-C2-5000-5010'), 'b.exe' ('c.exe' also staged in 'C:\cw\')
-* **Kali Linux (Gateway & C2 Controller):** 'eth0' (`192.168.50.20`, 'VMnet1' and 'eth1' ('192.168.60.20/24', External C2 LAN segment), 'net.ipv4.ip_forward=1' — Mono (`c.exe`), 'monodis', Wireshark / 'tshark' Python 3, `nc`
+- **Networks:** Two isolated VMware Workstation subnets — Internal Host-Only (`VMnet1`, `192.168.50.0/24`) and External C2 LAN segment (`192.168.60.0/24`)
+- **Windows 10 (Target & Snort IDS):** `Ethernet0` (`192.168.50.10/24`, gateway `192.168.50.20`) — Snort `2.9.20-WIN64 GRE (Build 82)` (interface `4`), Wireshark, Windows Defender Firewall (`Block-Botnet-C2-5000-5010`), `b.exe` (`c.exe` also staged in `C:\cw\`)
+- **Kali Linux (Gateway & C2 Controller):** `eth0` (`192.168.50.20/24`, `VMnet1`) and `eth1` (`192.168.60.20/24`, External C2 LAN segment), `net.ipv4.ip_forward=1` — Mono (`c.exe`), `monodis`, Wireshark / `tshark`, Python 3, `nc`
 
+## Summary of Findings
+- **Reconnaissance & Handshake:** `b.exe` probes TCP ports sequentially from `5000` (`IL_0018: ldc.i4 5000`), completing a three-way handshake with `c.exe` on port `5001` (`baseline_40772308.pcapng`, `tcp.stream eq 6`, 223 bytes / 7 turns).
+- **Session ID & Masking:** Input ID `40772308` is XORed with `289624359` (`IL_006e`–`IL_007a`) to yield Botnet ID `321745907`. C2 command keywords are masked at runtime through symbol-renamed helper methods inside class `'┌'`.
+- **Host Activity (`b_disasm.il`):** Contains `System.IO` file-handling calls (`Path::GetTempFileName`, `FileSystemInfo::set_Attributes`, and two `File::Exists` → `File::SetAttributes` → `File::Delete` → `StreamWriter` → `File::SetAttributes` routines within `IOException` handlers). No direct matches for `Registry`, `Diagnostics.Process`, or `Start(` were returned.
+- **C2 Protocol & Cryptanalysis:** Four CRLF-terminated (`\r\n`) client commands (`integration`, `hinting`, `connecting`, `bye`) receive rotating responses (`to` vs `in`, `amazon.com` vs `google.com`, and 168-char vs 203-char uppercase ciphertexts). Index of Coincidence peaked at `L = 8` (`0.0762`), and Vigenère decryption with key `TOULOUSE` recovered the AES/Rijndael plaintext.
+- **Snort IDS (`sid:1000001`–`1000006`):** Generated 15 live alerts (`1000001` ×7, `1000002` ×3, `1000003` ×1, `1000004` ×2, `1000005` ×1, `1000006` ×1) and zero new alerts against benign ICMP (`ping -n 4`) and a non-C2 CRLF-terminated TCP payload (`hello`) on port `5001`.
+- **Firewall Containment:** `Block-Botnet-C2-5000-5010` (`dir=out`, `action=block`, `protocol=TCP`, `remoteport=5000-5010`, all profiles `ON`) preserved `ping -n 2` (0% loss) while forcing `b.exe` to exit with `Giving up!` and logging `DROP TCP` entries on ports `5000` (`51209`) and `5001` (`51210`) in `pfirewall.log` at `13:11:19`.
+  
 ### Section 3: Testbed Setup Evidence
 * **Windows 10 — Wireshark 5.0.0 Installation:**
   <img width="2201" height="1375" alt="image" src="https://github.com/user-attachments/assets/fe0b15c1-3f48-4aff-9053-a72f6d6605e2" />
