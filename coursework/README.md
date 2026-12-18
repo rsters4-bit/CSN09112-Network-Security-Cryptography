@@ -54,46 +54,43 @@ For this coursework I analysed the provided botnet agent (**b.exe**) and control
 - Because Snort only logs traffic, **b.exe** could still talk to Kali while alerts were firing. Adding **Block-Botnet-C2-5000-5010** in Windows Defender Firewall with dropped-connection logging confirmed **ping** worked while **b.exe** failed.
 - Coursework folders started out mixed in with my labs at the root, and my Notepad screenshot cut off the right side of **local.rules**. I moved everything coursework-related under **coursework/**, linked the subfolder markdown files here, and pasted the full rules as plain text in the report.
   
-### Section 3: Testbed Setup Evidence
-* **Windows 10 — Wireshark 5.0.0 Installation:**
-  <img width="2201" height="1375" alt="image" src="https://github.com/user-attachments/assets/fe0b15c1-3f48-4aff-9053-a72f6d6605e2" />
+### Section 3 - Testbed Setup and Tooling
 
-* **Windows 10 — Snort 2.9.20 Installation:**
-<img width="1993" height="1237" alt="image" src="https://github.com/user-attachments/assets/0ebb52fb-da9b-46a7-acf9-19c9da348c6b" />
+1. image_a745c7.png
+Caption: Checking that snort, wireshark, tshark, python3, and nc are installed on Kali Linux.
 
-* **Windows 10 — Snort Version (`-V`) & Interface Index (`-W`) Check:**
- <img width="2091" height="878" alt="image" src="https://github.com/user-attachments/assets/eb6eef11-2a79-4a96-935f-150a48fdb057" />
+2. image_a722e0.png
+Caption: Coursework directory (~/cw) on Kali Linux showing staged b.exe, c.exe, and cw.zip with matching file sizes.
 
-* **Windows 10 — ILSpy 11.3 Installation:**
-<img width="2558" height="1415" alt="image" src="https://github.com/user-attachments/assets/22be5a72-aa34-48a7-a17b-d391b5c9469f" />
+3. image_a7551c.png
+Caption: Windows 10 target baseline check showing ping replies from 192.168.50.20, Allow ICMPv4-In firewall rule added, and b.exe / c.exe staged in C:\cw.
 
-* **Kali Linux — Mono, Snort & Unzip Dependencies Installed:**
-<img width="2556" height="1368" alt="image" src="https://github.com/user-attachments/assets/4acd9dfc-4837-44c9-9e95-c45192ca8b0b" />
+4. image_a5b62a.png
+Caption: Running the C2 controller (mono c.exe) on Kali Linux, confirming Bot Controller Version 9.0 starts without errors.
 
-### Section 4: Botnet Analysis and Incident Report Evidence
-* **Cross-Subnet C2 session - initializing session between b.exe (192.168.50.10) and mono c.exe (192.168.60.20) showing unique Botnet ID generation for ID 40772308.**
-<img width="821" height="169" alt="image" src="https://github.com/user-attachments/assets/4007edff-ca30-445f-b971-1bf8dcec69fa" />
-<img width="644" height="181" alt="image" src="https://github.com/user-attachments/assets/d38a73cc-20a9-4449-ab41-0d9c0039b0f4" />
+### Section 4.1 - Dynamic Analysis and Packet Captures
 
-* **Baseline Wireshark trace - (baseline_40772308.pcpapng) capturing TCP port scanning across 5000-5010 and active C2 session setup on port 5001.**
-<img width="2213" height="1317" alt="image" src="https://github.com/user-attachments/assets/908599d9-c594-4949-a2f4-55773b278ab0" />
+5. image_a5c994.png
+Caption: Running b.exe against 192.168.60.20 with student ID 40772308, printing Botnet ID 321745907 before completing its session.
 
-* **Reassembled application layer C2 request - response dialogue extracted from baseline_40772308.pcapng.**
-  <img width="1949" height="1093" alt="image" src="https://github.com/user-attachments/assets/a344d5b3-9559-4fdc-846e-77405838265a" />
+6. image_a5da98.png
+Caption: Wireshark capture filtered to TCP ports 5000-5010, showing the port 5001 handshake (frames 620-622) and the first integration command with CRLF endings (0d 0a) in frame 628. (Temp filename wireshark_Ethernet0HO3D03.pcapng, saved as baseline_40772308.pcapng.)
 
-* **Static analysis of b.exe - using monodis identifying port 5000 and string masking.**
-  <img width="710" height="882" alt="image" src="https://github.com/user-attachments/assets/af801356-2279-49c0-aeb0-0be5895c0359" />
-<img width="1485" height="283" alt="image" src="https://github.com/user-attachments/assets/30d3b1c1-5f3e-4fba-a7b7-bd39bd5382ab" />
-<img width="638" height="906" alt="image" src="https://github.com/user-attachments/assets/fd4e0960-b549-45dd-a442-875d3a4487e9" />
+7. image_a5eeac.png
+Caption: Follow TCP Stream output for tcp.stream eq 6 in baseline_40772308.pcapng (223 bytes, 7 turns) showing all four client commands and controller replies.
 
-<img width="494" height="188" alt="image" src="https://github.com/user-attachments/assets/51cfd4ec-3bfd-4ae7-9d8b-a126203cefcf" />
-<img width="494" height="155" alt="image" src="https://github.com/user-attachments/assets/1da9c41e-1cd8-41a3-91c1-535953bcafe4" />
+### Section 4.1-4.2 - Static Disassembly, Cryptanalysis, and Replay
 
-<img width="771" height="325" alt="image" src="https://github.com/user-attachments/assets/71d9d235-8e3b-4107-a5e7-53c9750f902c" />
+8. image_a600e4.png
+Caption: Static IL disassembly excerpt from b_disasm.il (monodis) showing hardcoded starting port 5000 (IL_0018), XOR derivation with 289624359 (IL_006e-IL_007a), and masked helper calls inside class '┌'.
 
-<img width="840" height="130" alt="image" src="https://github.com/user-attachments/assets/b0cf86cb-fb99-48f2-8ce2-4477f0d94c6a" />
+9. image_a704f5.png  (optional - or upload the .py file to analysis/ instead)
+Caption: Python script using Index of Coincidence and chi-squared scoring to estimate key length and decrypt the 168-character hinting payload.
 
-<img width="1102" height="766" alt="image" src="https://github.com/user-attachments/assets/b869b403-0ece-42f2-bf0b-6ea149fb5720" />
+10. [REPLACE image_a6eb18.png WITH YOUR FINAL TOULOUSE SCREENSHOT]
+Caption: Decryption output peaking at key length 8 (IoC 0.0762), recovering key TOULOUSE and the AES/Rijndael plaintext.
 
-<img width="1001" height="180" alt="image" src="https://github.com/user-attachments/assets/7eaf1bcc-c7f0-4e3d-b38c-3a1058b33af7" />
+11. image_a79024.png
+Caption: Manual Netcat replay against 192.168.60.20:5001 using CRLF (\r\n) line endings, returning rotating session replies (in, 203-character ciphertext, and google.com).
+
 
