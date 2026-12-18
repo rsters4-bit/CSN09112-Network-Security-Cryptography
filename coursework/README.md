@@ -53,7 +53,7 @@ For this coursework I analysed the provided botnet agent (**b.exe**) and control
 - My first **b.exe** run did not show **sid:1000002** or **sid:1000004** in the capture window, so I sent quick CRLF PowerShell tests on port **5001** to trigger all 6 rules live. Also, **sid:1000001** fired 4 times on closed-port **5000** retries and again on single replay port **57899** (inside the 10s **detection_filter** window), and Snort 2.9 printed **attempted-recon** as **Attempted Information Leak**. I noted both as limitations to tune later.
 - Because Snort only logs traffic, **b.exe** could still talk to Kali while alerts were firing. Adding **Block-Botnet-C2-5000-5010** in Windows Defender Firewall with dropped-connection logging confirmed **ping** worked while **b.exe** failed.
 
-  
+## Supporting Screenshots
 ### Section 3 - Testbed Setup and Tooling
 
 <img width="494" height="155" alt="image" src="https://github.com/user-attachments/assets/b9ca9a7c-7035-4743-9cbc-f55bb36768e9" />
