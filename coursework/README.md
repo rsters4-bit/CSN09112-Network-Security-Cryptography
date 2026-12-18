@@ -56,7 +56,8 @@ For this coursework I analysed the provided botnet agent (**b.exe**) and control
   
 ### Section 3 - Testbed Setup and Tooling
 
-1. image_a745c7.png
+<img width="494" height="155" alt="image" src="https://github.com/user-attachments/assets/b9ca9a7c-7035-4743-9cbc-f55bb36768e9" />
+
 Caption: Checking that snort, wireshark, tshark, python3, and nc are installed on Kali Linux.
 
 2. image_a722e0.png
