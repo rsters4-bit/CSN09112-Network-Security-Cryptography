@@ -25,9 +25,9 @@ For this coursework I analysed the provided botnet agent (`b.exe`) and controlle
 
 
 ### Testbed Setup
-- **Networks:** Two isolated VMware Workstation subnets — Internal Host-Only (`VMnet1`, `192.168.50.0/24`) and External C2 LAN segment (`192.168.60.0/24`)
-- **Windows 10 (Target & Snort IDS):** `Ethernet0` (`192.168.50.10/24`, gateway `192.168.50.20`) — Snort `2.9.20-WIN64 GRE (Build 82)` (interface `4`), Wireshark, Windows Defender Firewall (`Block-Botnet-C2-5000-5010`), `b.exe` (`c.exe` also staged in `C:\cw\`)
-- **Kali Linux (Gateway & C2 Controller):** `eth0` (`192.168.50.20/24`, `VMnet1`) and `eth1` (`192.168.60.20/24`, External C2 LAN segment), `net.ipv4.ip_forward=1` — Mono (`c.exe`), `monodis`, Wireshark / `tshark`, Python 3, `nc`
+- **Subnets:** Internal Host-Only (`VMnet1`, `192.168.50.0/24`) and an isolated External C2 LAN segment (`192.168.60.0/24`).
+- **Windows 10 (target and Snort):** `Ethernet0` on `192.168.50.10/24` (gateway `192.168.50.20`), running Snort `2.9.20-WIN64 GRE (Build 82)` on interface `4`, Wireshark, Windows Defender Firewall (`Block-Botnet-C2-5000-5010`), and `b.exe` (`c.exe` is also in `C:\cw\`).
+- **Kali Linux (gateway and controller):** `eth0` on `192.168.50.20/24` (`VMnet1`) and `eth1` on `192.168.60.20/24` (External C2 LAN segment) with `net.ipv4.ip_forward=1`. Tools: Mono (`c.exe`), `monodis`, Wireshark / `tshark`, Python 3, `nc`.
 
 ## Summary of Findings
 - **Reconnaissance & Handshake:** `b.exe` probes TCP ports sequentially from `5000` (`IL_0018: ldc.i4 5000`), completing a three-way handshake with `c.exe` on port `5001` (`baseline_40772308.pcapng`, `tcp.stream eq 6`, 223 bytes / 7 turns).
