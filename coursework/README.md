@@ -7,8 +7,8 @@
 **Submission Date** 18 December 2026
 
 ## Overview
+For this coursework I analysed the provided botnet agent (`b.exe`) and controller (`c.exe`) inside a locked-down two-subnet VMware setup. I captured live traffic in Wireshark, disassembled the agent with `monodis`, cracked the encoded server reply in Python, and replayed commands manually with `nc`. From what I found, I wrote six custom Snort `2.9.20-WIN64` rules (`sid:1000001` to `1000006`) and added an outbound Windows Defender Firewall rule (`Block-Botnet-C2-5000-5010`) to actually block ports `5000-5010`.
 
-This Coursework investigates a provided botnet agent (b.exe) and Command and Control (C2) controller (c.exe) inside an isolated two-subnet VMware Workstation testbed. Using a hybrid methodology combining dynamic packet capture in Wireshark, static .NET CIL disassembly (monodis), classical cryptanalysis, and manual Netcat (nc) replay the study identifies the botnet's port probing behaviour, host file system API calls, session ID derivation, and CRLF terminated C2 protocol. These verified findings inform six custom Snort 2.9.20-WIN64 Intrusion Detection System (IDS) signatures (sid:1000001-1000006) and a stateful Windows Defender Firewall egress block rule (Block-Botnet-C2-5000-5010) covering TCP ports (5000-5010).
 
 ### Artefact Integrity (SHA-256)
 | Artefact | Size | SHA-256 Digest |
