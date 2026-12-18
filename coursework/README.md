@@ -7,7 +7,7 @@
 **Submission Date** 18 December 2026
 
 ## Overview
-For this coursework I analysed the provided botnet agent (`b.exe`) and controller (`c.exe`) inside a locked-down two-subnet VMware setup. I captured live traffic in Wireshark, disassembled the agent with `monodis`, cracked the encoded server reply in Python, and replayed commands manually with `nc`. From what I found, I wrote six custom Snort `2.9.20-WIN64` rules (`sid:1000001` to `1000006`) and added an outbound Windows Defender Firewall rule (`Block-Botnet-C2-5000-5010`) to actually block ports `5000-5010`.
+For this coursework I analysed the provided botnet agent (**b.exe**) and controller (**c.exe**) inside a locked-down two-subnet VMware setup. I captured live traffic in Wireshark, disassembled the agent with **monodis**, cracked the encoded server reply in Python, and replayed commands manually with **nc**. From what I found, I wrote six custom Snort **2.9.20-WIN64** rules (**sid:1000001** to **1000006**) and added an outbound Windows Defender Firewall rule (**Block-Botnet-C2-5000-5010**) to actually block ports **5000-5010**.
 
 
 ### SHA-256 Hashes
