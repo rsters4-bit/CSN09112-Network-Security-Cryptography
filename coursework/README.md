@@ -1,14 +1,14 @@
 ## Coursework: Botnet Analysis with Intrusion Detection
 
 ### Progress Checklist
-- [x] **Section 3:** Isolated Host-Only testbed (`192.168.50.0/24' and '192.168.60.0/24'), Ipv4 forwarding, Snort '2.9.20-WIN64' validated, `c.exe`) verified on Kali
+- [x] **Section 3:** Isolated Host-Only testbed (`192.168.50.0/24' and '192.168.60.0/24'), Ipv4 forwarding, Snort '2.9.20-WIN64' validated, `c.exe` verified on Kali
 - [x] **Section 4:** Baseline Wireshark capture (`pcaps/`), static analysis, and payload decoding (`analysis/`)
 - [x] **Section 5:** Custom Snort rules & alerts (`ids-snort/`), egress firewall blocking TCP 5000–5010 (`firewall/`)
 
 ### Testbed Setup
-* **Network:** VMware Host-Only (`VMnet1`, `192.168.50.0/24`)
-* **Windows 10 (Target / IDS):** `192.168.50.10` — Snort 2.9.20, Wireshark, `b.exe`
-* **Kali Linux (C2 Controller):** `192.168.50.20` — Mono (`c.exe`), Snort, Wireshark, Python 3, `nc`
+* **Network:** Two isolated VMware Workstation subnets - Internal Host-Only (`VMnet1`, `192.168.50.0/24`) and External C2 LAN segment ('192.168.60.0/24')
+* **Windows 10 (Target & Snort IDS):** 'Ethernet0' (`192.168.50.10/24`, gateway '192.168.50.20') - Snort '2.9.20-WIN64 GRE (Build 82)' (interface '4'), Wireshark, Windows Defender Firewall ('Block-Botnet-C2-5000-5010'), 'b.exe' ('c.exe' also staged in 'C:\cw\')
+* **Kali Linux (Gateway & C2 Controller):** 'eth0' (`192.168.50.20`, 'VMnet1' and 'eth1' ('192.168.60.20/24', External C2 LAN segment), 'net.ipv4.ip_forward=1' — Mono (`c.exe`), 'monodis', Wireshark / 'tshark' Python 3, `nc`
 
 ### Section 3: Testbed Setup Evidence
 * **Windows 10 — Wireshark 5.0.0 Installation:**
