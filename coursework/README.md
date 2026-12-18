@@ -58,32 +58,39 @@ For this coursework I analysed the provided botnet agent (**b.exe**) and control
 
 <img width="494" height="155" alt="image" src="https://github.com/user-attachments/assets/b9ca9a7c-7035-4743-9cbc-f55bb36768e9" />
 
-Caption: Checking that snort, wireshark, tshark, python3, and nc are installed on Kali Linux.
+Checking that snort, wireshark, tshark, python3, and nc are installed on Kali Linux.
 
-2. image_a722e0.png
-Caption: Coursework directory (~/cw) on Kali Linux showing staged b.exe, c.exe, and cw.zip with matching file sizes.
+<img width="494" height="188" alt="image" src="https://github.com/user-attachments/assets/5f05a18c-9310-457c-9e8b-21bd58b3258e" />
 
-3. image_a7551c.png
-Caption: Windows 10 target baseline check showing ping replies from 192.168.50.20, Allow ICMPv4-In firewall rule added, and b.exe / c.exe staged in C:\cw.
+Coursework directory (~/cw) on Kali Linux showing staged b.exe, c.exe, and cw.zip with matching file sizes.
 
-4. image_a5b62a.png
-Caption: Running the C2 controller (mono c.exe) on Kali Linux, confirming Bot Controller Version 9.0 starts without errors.
+<img width="771" height="325" alt="image" src="https://github.com/user-attachments/assets/0b3a96b0-72c5-4a2f-b0dc-a55c1d02bc41" />
+
+Windows 10 target baseline check showing ping replies from 192.168.50.20, Allow ICMPv4-In firewall rule added, and b.exe / c.exe staged in C:\cw.
+
+<img width="821" height="169" alt="image" src="https://github.com/user-attachments/assets/f79c6a60-000d-4d54-af6e-286e888e75a3" />
+
+Running the C2 controller (mono c.exe) on Kali Linux, confirming Bot Controller Version 9.0 starts without errors.
 
 ### Section 4.1 - Dynamic Analysis and Packet Captures
 
-5. image_a5c994.png
-Caption: Running b.exe against 192.168.60.20 with student ID 40772308, printing Botnet ID 321745907 before completing its session.
+<img width="644" height="181" alt="image" src="https://github.com/user-attachments/assets/86005015-b461-4637-8b49-f90ffc6ad603" />
 
-6. image_a5da98.png
-Caption: Wireshark capture filtered to TCP ports 5000-5010, showing the port 5001 handshake (frames 620-622) and the first integration command with CRLF endings (0d 0a) in frame 628. (Temp filename wireshark_Ethernet0HO3D03.pcapng, saved as baseline_40772308.pcapng.)
+Running b.exe against 192.168.60.20 with student ID 40772308, printing Botnet ID 321745907 before completing its session.
 
-7. image_a5eeac.png
-Caption: Follow TCP Stream output for tcp.stream eq 6 in baseline_40772308.pcapng (223 bytes, 7 turns) showing all four client commands and controller replies.
+<img width="2213" height="1317" alt="image" src="https://github.com/user-attachments/assets/021e66a9-8b36-4fdc-a7ae-ceec7a0f6305" />
+
+Wireshark capture filtered to TCP ports 5000-5010, showing the port 5001 handshake (frames 620-622) and the first integration command with CRLF endings (0d 0a) in frame 628. (Temp filename wireshark_Ethernet0HO3D03.pcapng, saved as baseline_40772308.pcapng.)
+
+<img width="1949" height="1093" alt="image" src="https://github.com/user-attachments/assets/11046c31-42dc-4fa7-903e-9eff762f7e36" />
+
+Follow TCP Stream output for tcp.stream eq 6 in baseline_40772308.pcapng (223 bytes, 7 turns) showing all four client commands and controller replies.
 
 ### Section 4.1-4.2 - Static Disassembly, Cryptanalysis, and Replay
 
-8. image_a600e4.png
-Caption: Static IL disassembly excerpt from b_disasm.il (monodis) showing hardcoded starting port 5000 (IL_0018), XOR derivation with 289624359 (IL_006e-IL_007a), and masked helper calls inside class '┌'.
+<img width="710" height="882" alt="image" src="https://github.com/user-attachments/assets/d6d161ef-9f86-4540-84a6-f0ada7279538" />
+
+Static IL disassembly excerpt from b_disasm.il (monodis) showing hardcoded starting port 5000 (IL_0018), XOR derivation with 289624359 (IL_006e-IL_007a), and masked helper calls inside class '┌'.
 
 9. image_a704f5.png  (optional - or upload the .py file to analysis/ instead)
 Caption: Python script using Index of Coincidence and chi-squared scoring to estimate key length and decrypt the 168-character hinting payload.
@@ -91,7 +98,8 @@ Caption: Python script using Index of Coincidence and chi-squared scoring to est
 10. [REPLACE image_a6eb18.png WITH YOUR FINAL TOULOUSE SCREENSHOT]
 Caption: Decryption output peaking at key length 8 (IoC 0.0762), recovering key TOULOUSE and the AES/Rijndael plaintext.
 
-11. image_a79024.png
-Caption: Manual Netcat replay against 192.168.60.20:5001 using CRLF (\r\n) line endings, returning rotating session replies (in, 203-character ciphertext, and google.com).
+<img width="1001" height="180" alt="image" src="https://github.com/user-attachments/assets/68ac4800-58ac-4c16-ab57-a4f34909765b" />
+
+Manual Netcat replay against 192.168.60.20:5001 using CRLF (\r\n) line endings, returning rotating session replies (in, 203-character ciphertext, and google.com).
 
 
