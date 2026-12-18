@@ -10,12 +10,13 @@
 For this coursework I analysed the provided botnet agent (`b.exe`) and controller (`c.exe`) inside a locked-down two-subnet VMware setup. I captured live traffic in Wireshark, disassembled the agent with `monodis`, cracked the encoded server reply in Python, and replayed commands manually with `nc`. From what I found, I wrote six custom Snort `2.9.20-WIN64` rules (`sid:1000001` to `1000006`) and added an outbound Windows Defender Firewall rule (`Block-Botnet-C2-5000-5010`) to actually block ports `5000-5010`.
 
 
-### Artefact Integrity (SHA-256)
-| Artefact | Size | SHA-256 Digest |
+### SHA-256 Hashes
+| File | Size | SHA-256 |
 | :--- | :--- | :--- |
-| `b.exe` (Bot Agent) | 86,016 bytes | `67873102e0586ed8ec324f1845f438dac56806ccd9c5e0aed4642da0d7cf7c05` |
-| `c.exe` (C2 Controller) | 749,568 bytes | `0fab880fc1c03d51e150e2e361ff25ced538a9424b61d45e0b3734db5cf68134` |
-| `cw.zip` (Original Archive) | 587,935 bytes | `6e6c56077cdc63cce814e802052f997cd4f1f4a3d2dee17f9c6c7b36d4d0725d` |
+| `b.exe` | 86,016 bytes | `67873102e0586ed8ec324f1845f438dac56806ccd9c5e0aed4642da0d7cf7c05` |
+| `c.exe` | 749,568 bytes | `0fab880fc1c03d51e150e2e361ff25ced538a9424b61d45e0b3734db5cf68134` |
+| `cw.zip` | 587,935 bytes | `6e6c56077cdc63cce814e802052f997cd4f1f4a3d2dee17f9c6c7b36d4d0725d` |
+
 
 ### Progress Checklist
 
