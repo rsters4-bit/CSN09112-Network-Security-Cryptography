@@ -16,6 +16,7 @@ This Coursework investigates a provided botnet agent (b.exe) and Command and Con
 | `b.exe` (Bot Agent) | 86,016 bytes | `67873102e0586ed8ec324f1845f438dac56806ccd9c5e0aed4642da0d7cf7c05` |
 | `c.exe` (C2 Controller) | 749,568 bytes | `0fab880fc1c03d51e150e2e361ff25ced538a9424b61d45e0b3734db5cf68134` |
 | `cw.zip` (Original Archive) | 587,935 bytes | `6e6c56077cdc63cce814e802052f997cd4f1f4a3d2dee17f9c6c7b36d4d0725d` |
+
 ### Progress Checklist
 - [x] **Section 3:** Isolated Host-Only testbed (`192.168.50.0/24' and '192.168.60.0/24'), Ipv4 forwarding, Snort '2.9.20-WIN64' validated, `c.exe` verified on Kali
 - [x] **Section 4:** Baseline Wireshark capture (`pcaps/`), static analysis, and payload decoding (`analysis/`)
