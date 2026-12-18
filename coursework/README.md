@@ -19,10 +19,10 @@ For this coursework I analysed the provided botnet agent (`b.exe`) and controlle
 
 
 ### Progress Checklist
+- [x] **Section 3 (Testbed):** Built the two-subnet VMware lab (`192.168.50.0/24` and `192.168.60.0/24`), turned on IPv4 forwarding, tested Snort `2.9.20-WIN64`, and checked `c.exe` runs on Kali.
+- [x] **Section 4 (Analysis):** Saved the baseline capture ([`pcaps/`](./pcaps/)), traced port `5000-5010` probing, ran `monodis` and checked `System.IO` calls, decrypted the Vigenère payload (`TOULOUSE`), and replayed the protocol with `nc` ([`analysis/`](./analysis/)).
+- [x] **Section 5 (IDS & Firewall):** Wrote six Snort rules (`sid:1000001` to `1000006`), ran live and benign tests ([`ids-snort/`](./ids-snort/)), and blocked TCP `5000-5010` with Windows Firewall plus logging ([`firewall/`](./firewall/)).
 
-- [x] **Section 3 (Testbed):** Isolated two-subnet VMware testbed (`192.168.50.0/24` and `192.168.60.0/24`), IPv4 forwarding verified, Snort `2.9.20-WIN64` validated, `c.exe` verified on Kali
-- [x] **Section 4 (Analysis):** Baseline capture ([`pcaps/`](./pcaps/)), port `5000–5010` probing, static IL disassembly (`monodis`) & `System.IO` host checks, Vigenère decryption (`TOULOUSE`), and manual `nc` replay ([`analysis/`](./analysis/))
-- [x] **Section 5 (IDS & Containment):** Custom Snort rules (`sid:1000001`–`1000006`), live alert testing & benign check ([`ids-snort/`](./ids-snort/)), and outbound firewall containment with `pfirewall.log` drop evidence ([`firewall/`](./firewall/))
 
 ### Testbed Setup
 - **Networks:** Two isolated VMware Workstation subnets — Internal Host-Only (`VMnet1`, `192.168.50.0/24`) and External C2 LAN segment (`192.168.60.0/24`)
