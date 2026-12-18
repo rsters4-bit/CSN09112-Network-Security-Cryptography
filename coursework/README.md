@@ -1,7 +1,9 @@
 ## Coursework: Botnet Analysis with Intrusion Detection
 
 **Author** Steven Baruc (40772308)
+
 **Module:** CSN09112 - Network Security and Cryptography (Edinburgh Napier University)
+
 **Submission Date** 18 December 2026
 
 ## Overview
