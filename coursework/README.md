@@ -95,8 +95,9 @@ Static IL disassembly excerpt from b_disasm.il (monodis) showing hardcoded start
 9. image_a704f5.png  (optional - or upload the .py file to analysis/ instead)
 Caption: Python script using Index of Coincidence and chi-squared scoring to estimate key length and decrypt the 168-character hinting payload.
 
-10. [REPLACE image_a6eb18.png WITH YOUR FINAL TOULOUSE SCREENSHOT]
-Caption: Decryption output peaking at key length 8 (IoC 0.0762), recovering key TOULOUSE and the AES/Rijndael plaintext.
+<img width="940" height="259" alt="image" src="https://github.com/user-attachments/assets/fadb3262-8366-4321-bc92-9a94c3d7dbb6" />
+
+Decryption output peaking at key length 8 (IoC 0.0762), recovering key TOULOUSE and the AES/Rijndael plaintext.
 
 <img width="1001" height="180" alt="image" src="https://github.com/user-attachments/assets/68ac4800-58ac-4c16-ab57-a4f34909765b" />
 
